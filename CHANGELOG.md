@@ -1,3 +1,11 @@
+## [2.1.2](https://github.com/JinnElements/jinn-tap/compare/v2.1.1...v2.1.2) (2026-12-26)
+
+
+### Bug Fixes
+
+* keep the space alone between two inline elements on import ([5474ac0](https://github.com/JinnElements/jinn-tap/commit/5474ac0626b6ac9459697864d8d9dee524dbfa9f))
+* update tiptap to 3.35.3 ([7bd2e3b](https://github.com/JinnElements/jinn-tap/commit/7bd2e3b18a100505f15f346532124ad26bba1ffc))
+
 ## [2.1.1](https://github.com/JinnElements/jinn-tap/compare/v2.1.0...v2.1.1) (2026-07-31)
 
 
